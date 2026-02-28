@@ -1,0 +1,5 @@
+{
+  "name": "VisionTraffic AI",
+  "description": "AI-powered traffic control system that prioritizes emergency vehicles using computer vision.",
+  "requestFramePermissions": ["camera"]
+}
